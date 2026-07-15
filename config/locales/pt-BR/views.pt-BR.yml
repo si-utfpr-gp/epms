@@ -1,9 +1,9 @@
 pt-BR:
   app:
-    name: Sistema de Reservas de Espaços Institucionais
-    short_name: Sistema de Reservas de Espaços Institucionais
-    title: Sistema de Reservas de Espaços Institucionais
-    description: Sistema de Reservas de Espaços Institucionais
+    name: Sistema de Gestão de Projetos de Extensão
+    short_name: EPMS
+    title: Sistema de Gestão de Projetos de Extensão
+    description: Sistema de Gestão de Projetos de Extensão
   prompt:
     confirm: Tem certeza?
   actions:
@@ -53,11 +53,11 @@ pt-BR:
       updated_at: Última atualização em 06 de junho de 2026.
       sections:
         - title: 1. Aceitação dos termos
-          body: Ao acessar ou utilizar o Sistema de Reservas de Espaços Institucionais, o usuário declara que leu, compreendeu e concorda com estes Termos de Uso.
+          body: Ao acessar ou utilizar o Sistema de Gestão de Projetos de Extensão, o usuário declara que leu, compreendeu e concorda com estes Termos de Uso.
         - title: 2. Finalidade do sistema
-          body: O sistema tem como finalidade apoiar a solicitação, análise, organização e acompanhamento de reservas de espaços institucionais vinculados à universidade.
+          body: O sistema tem como finalidade apoiar a solicitação, análise, organização e acompanhamento de projetos de extensão vinculados à universidade.
         - title: 3. Responsabilidades do usuário
-          body: O usuário deve fornecer informações verdadeiras, utilizar sua conta de forma individual e zelar pelo uso adequado dos espaços, equipamentos e recursos reservados.
+          body: O usuário deve fornecer informações verdadeiras, utilizar sua conta de forma individual e zelar pelo uso adequado das informações, documentos e recursos relacionados aos projetos.
         - title: 4. Uso adequado
           body: É proibido utilizar o sistema para fins ilícitos, para prejudicar terceiros, para inserir informações falsas ou para comprometer a disponibilidade, integridade ou segurança da aplicação.
         - title: 5. Conta e credenciais
@@ -65,7 +65,7 @@ pt-BR:
         - title: 6. Reservas e cancelamentos
           body: As reservas podem estar sujeitas à análise administrativa, regras internas, disponibilidade dos espaços e prazos definidos pela instituição.
         - title: 7. Tratamento de dados
-          body: Os dados informados no sistema serão utilizados para identificação do usuário, processamento das reservas, comunicação institucional e registro das operações necessárias ao serviço.
+          body: Os dados informados no sistema serão utilizados para identificação do usuário, processamento dos projetos, comunicação institucional e registro das operações necessárias ao serviço.
         - title: 8. Alterações dos termos
           body: Estes Termos de Uso podem ser atualizados para refletir mudanças legais, institucionais ou operacionais. A versão vigente ficará disponível nesta página.
         - title: 9. Contato

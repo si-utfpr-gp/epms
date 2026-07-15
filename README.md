@@ -1,10 +1,10 @@
-# SR-UTFPR(GP)
+# EPMS
 
-Space Reservation – Federal University of Technology - Paraná (Guarapuava Campus). (From portuguese Brazil: Reserva de espaço - Universidade Tecnológica Federal do Paraná (Campus Guarapuava))
+Extension Project Management System – Federal University of Technology - Paraná (Guarapuava Campus).
 
-## What is the SR-UTFPR?
+## What is EPMS?
 
-SR-UTFPR is an academic environment management and scheduling system. The platform simplifies and centralizes the organization of institutional spaces, replacing decentralized controls with an intuitive digital workflow to optimize time and communication among students, faculty, and administration.
+EPMS is an extension project management system. The platform simplifies and centralizes the organization of extension projects, replacing decentralized controls with an intuitive digital workflow to optimize time and communication among students, faculty, and administration.
 
 ### Maintainers
 
@@ -19,6 +19,6 @@ SR-UTFPR is an academic environment management and scheduling system. The platfo
 
 ### License
 
-MIT License. Copyright 2026 SR-UTFPR(GP).
+MIT License. Copyright 2026 EPMS.
 
-You are not granted rights or licenses to the trademarks of the SR-UTFPR(GP), including without limitation the SR-UTFPR(GP) name or logo.
+You are not granted rights or licenses to the trademarks of EPMS, including without limitation the EPMS name or logo.
